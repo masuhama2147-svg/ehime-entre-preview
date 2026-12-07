@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: /
+
+Sitemap: https://ccr.ehime-u.ac.jp/ehime-entre/sitemap.xml
