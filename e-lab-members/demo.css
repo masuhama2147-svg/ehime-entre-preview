@@ -1,5 +1,6 @@
-/* 塾生ページの見本（個人 Pages）だけの帯。画面の下に固定し、本文が隠れないよう下に余白を足す */
-body {
+/* 塾生ページの見本（個人 Pages）だけの帯。画面の下に固定し、本文が隠れないよう下に余白を足す。
+   余白は塾生ページの枠（.app-shell）の中に足す（左の帯の背景が、余白の所まで続くように） */
+.app-shell {
   padding-bottom: 96px;
 }
 .demo-notice {
@@ -42,7 +43,7 @@ body {
   border: 0;
 }
 @media (max-width: 760px) {
-  body {
+  .app-shell {
     padding-bottom: 150px;
   }
   .demo-notice {
