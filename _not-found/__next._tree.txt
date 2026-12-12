@@ -5,4 +5,4 @@
 :HL["/ehime-entre-preview/_next/static/chunks/2msvqo6favzl9.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"srDIr1Aoz4Y5UzVioCoea","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"-ujGlz4qn6bm80BrMi4_o","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
