@@ -1,0 +1,26 @@
+<svg viewBox="-2 -2 4 4" xmlns="http://www.w3.org/2000/svg" width="300" height="300">
+<clipPath id="c">
+<circle cy="1" r="1"/>
+</clipPath>
+<mask id="a" fill="#000">
+<circle cx="1" r="1" transform="rotate(30)" fill="#fff"/>
+<circle cx="1" r="1"/>
+<circle cy="-1" r="1" transform="rotate(60)" fill="#fff"/>
+<circle cy="-1" r="1" transform="rotate(30)"/>
+<circle cy="1" r="1"/>
+<circle cy="-1" r="1" fill="#fff"/>
+<circle cx="-1" r="1" transform="rotate(60)"/>
+<circle cx="-1" r="1" transform="rotate(30)" fill="#fff"/>
+<circle cx="-1" r="1"/>
+<circle cy="1" r="1" transform="rotate(60)" fill="#fff"/>
+<circle cy="1" r="1" transform="rotate(30)"/>
+</mask>
+<mask id="b" fill="#000">
+<circle cy="1" r="1" fill="#fff"/>
+<circle cx="1" r="1" transform="rotate(30)"/>
+<circle cx="1" r="1" fill="#fff"/>
+<circle cy="-1" r="1" transform="rotate(60)"/>
+</mask>
+<circle r="4" mask="url(#a)"/>
+<circle r="4" mask="url(#b)" clip-path="url(#c)"/>
+</svg>
