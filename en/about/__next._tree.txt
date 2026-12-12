@@ -8,9 +8,9 @@
 :HL["/ehime-entre-preview/_next/static/media/6d74e39191e78e88-s.p.0fhiaplbf_4wa.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/ehime-entre-preview/_next/static/media/86fd170c8543a779-s.p.2yee423r7ahpo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/ehime-entre-preview/_next/static/chunks/2309_uqvwghmc.css","style"]
-:HL["/ehime-entre-preview/_next/static/chunks/0ttt9ykumr5g2.css","style"]
+:HL["/ehime-entre-preview/_next/static/chunks/41nxdtzaq0dn5.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":"about","h":64,"c":"$Q4"}]]
 2:[["children",{"s":"en","h":48,"c":"$Q3"}]]
 1:[["children",{"s":"(en)","h":112,"c":"$Q2"}]]
-0:{"b":"AXAtS_e_6QqMvsvo-NEdA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"sZHX-Js5eTF_pppkJIBR7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
